@@ -1,0 +1,21 @@
+# Virtual environments
+.env/
+.venv/
+venv/
+env/
+envs/
+venv-*/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Test and tooling caches
+.pytest_cache/
+coverage/
+htmlcov/
+
+# Project cache directory
+cache/
